@@ -1,2 +1,2 @@
 # Final-yusuf-onus
-Görsel Programlama vize sınavı projesi
+Görsel Programlama Final sınavı projesi
