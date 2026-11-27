@@ -1,2 +1,2 @@
-# vize-yusuf-onus
+# Final-yusuf-onus
 Görsel Programlama vize sınavı projesi
